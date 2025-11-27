@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv
+env/
+venv/
+*.png
+!experiment_results.png
+!cifar10_landscape.png
+report.latex
+research.txt
+walkthrough.md
+Walkthrough.md
+problem.txt
